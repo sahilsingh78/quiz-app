@@ -1,0 +1,77 @@
+[
+  {
+    "question": "Who was the first President of India?",
+    "options": ["Rajendra Prasad", "Jawaharlal Nehru", "S. Radhakrishnan", "Mahatma Gandhi"],
+    "correct": "Rajendra Prasad"
+  },
+  {
+    "question": "Which Mughal emperor built the Taj Mahal?",
+    "options": ["Akbar", "Aurangzeb", "Shah Jahan", "Humayun"],
+    "correct": "Shah Jahan"
+  },
+  {
+    "question": "In which year did India gain independence?",
+    "options": ["1945", "1947", "1950", "1962"],
+    "correct": "1947"
+  },
+  {
+    "question": "Who was known as the Iron Man of India?",
+    "options": ["B. R. Ambedkar", "Vallabhbhai Patel", "Subhas Chandra Bose", "Jawaharlal Nehru"],
+    "correct": "Vallabhbhai Patel"
+  },
+  {
+    "question": "Who was the founder of the Maurya Empire?",
+    "options": ["Ashoka", "Chandragupta Maurya", "Bindusara", "Chanakya"],
+    "correct": "Chandragupta Maurya"
+  },
+  {
+    "question": "Which battle marked the beginning of British rule in India?",
+    "options": ["Battle of Haldighati", "Battle of Buxar", "Battle of Plassey", "Battle of Panipat"],
+    "correct": "Battle of Plassey"
+  },
+  {
+    "question": "Who started the Quit India Movement in 1942?",
+    "options": ["Subhas Chandra Bose", "Jawaharlal Nehru", "Mahatma Gandhi", "Sardar Patel"],
+    "correct": "Mahatma Gandhi"
+  },
+  {
+    "question": "Who was the last Governor-General of independent India?",
+    "options": ["Lord Mountbatten", "Rajendra Prasad", "C. Rajagopalachari", "Morarji Desai"],
+    "correct": "C. Rajagopalachari"
+  },
+  {
+    "question": "Who wrote the Indian national anthem 'Jana Gana Mana'?",
+    "options": ["Rabindranath Tagore", "Bankim Chandra Chatterjee", "Mahatma Gandhi", "Sarojini Naidu"],
+    "correct": "Rabindranath Tagore"
+  },
+  {
+    "question": "Which Indian freedom fighter founded the Indian National Army (INA)?",
+    "options": ["Mahatma Gandhi", "Bal Gangadhar Tilak", "Subhas Chandra Bose", "Bhagat Singh"],
+    "correct": "Subhas Chandra Bose"
+  },
+  {
+    "question": "Who was the first woman ruler of Delhi?",
+    "options": ["Rani of Jhansi", "Razia Sultana", "Ahilyabai Holkar", "Indira Gandhi"],
+    "correct": "Razia Sultana"
+  },
+  {
+    "question": "Which emperor spread Buddhism outside India?",
+    "options": ["Ashoka", "Chandragupta Maurya", "Samudragupta", "Harshavardhana"],
+    "correct": "Ashoka"
+  },
+  {
+    "question": "In which year was the Jallianwala Bagh massacre?",
+    "options": ["1915", "1917", "1919", "1921"],
+    "correct": "1919"
+  },
+  {
+    "question": "Who gave the famous slogan 'Swaraj is my birthright and I shall have it'?",
+    "options": ["Mahatma Gandhi", "Bal Gangadhar Tilak", "Bhagat Singh", "Lala Lajpat Rai"],
+    "correct": "Bal Gangadhar Tilak"
+  },
+  {
+    "question": "Who was the first woman to become the Prime Minister of India?",
+    "options": ["Sarojini Naidu", "Indira Gandhi", "Pratibha Patil", "Sonia Gandhi"],
+    "correct": "Indira Gandhi"
+  }
+]
