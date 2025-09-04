@@ -8,6 +8,8 @@ function decodeHtml(html) {
 }
 
 export default function QuestionCard({ data, selected, onSelect }) {
+  if (!data) return null; // 🔹 Guard: prevent rendering if data is undefined
+
   return (
     <div className="p-4 bg-black text-white border-2 border-gray-400 rounded-lg shadow">
       <h2 className="text-lg font-semibold mb-4">
